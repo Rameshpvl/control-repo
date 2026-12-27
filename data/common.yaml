@@ -1,4 +1,6 @@
 ---
+profile::database::db_name: 'fincoredb'
+profile::database::db_user: 'fincoreapp'
 profile::base::timezone: 'Asia/Kolkata'
 
 profile::base::ntp_servers:
