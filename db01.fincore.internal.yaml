@@ -1,0 +1,8 @@
+web01.fincore.internal
+          |
+          v
+role::web_server
+          |
+          +----> profile::base
+          |
+          +----> profile::webserver
