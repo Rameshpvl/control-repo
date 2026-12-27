@@ -1,0 +1,4 @@
+---
+profile::base::motd_message: 'FinCore PRODUCTION'
+profile::base::admin_users:
+  - 'prodadmin'

@@ -1,0 +1,4 @@
+---
+profile::base::motd_message: 'FinCore DEVELOPMENT'
+profile::base::admin_users:
+  - 'devadmin'

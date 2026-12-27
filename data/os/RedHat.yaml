@@ -1,0 +1,5 @@
+---
+profile::base::ntp_package: 'chrony'
+profile::base::ntp_service: 'chronyd'
+profile::webserver::package_name: 'nginx'
+profile::webserver::service_name: 'nginx'

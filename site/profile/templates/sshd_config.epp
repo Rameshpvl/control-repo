@@ -1,0 +1,5 @@
+<%- | Boolean $permit_root = false | -%>
+PermitRootLogin <%= $permit_root ? { true => 'yes', false => 'no' } %>
+X11Forwarding no
+MaxAuthTries 3
+ClientAliveInterval 300

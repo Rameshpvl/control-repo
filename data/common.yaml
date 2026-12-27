@@ -1,0 +1,25 @@
+---
+profile::base::timezone: 'Asia/Kolkata'
+
+profile::base::ntp_servers:
+  - '0.pool.ntp.org'
+  - '1.pool.ntp.org'
+
+profile::base::admin_users:
+  - 'puppetadmin'
+
+profile::base::firewall_rules:
+  '100 allow ssh':
+    dport: 22
+    proto: tcp
+    action: accept
+
+plookup_options:
+  profile::base::ntp_servers:
+    merge: unique
+
+  profile::base::admin_users:
+    merge: unique
+
+  profile::base::firewall_rules:
+    merge: deep

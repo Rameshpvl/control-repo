@@ -1,0 +1,13 @@
+<%- |
+  String $message,
+  String $hostname,
+  String $ip_address,
+  Integer $cpu_count
+| -%>
+========================================
+ FinCore Systems
+ <%= $message %>
+ Hostname: <%= $hostname %>
+ IP Address: <%= $ip_address %>
+ CPU Count: <%= $cpu_count %>
+========================================

@@ -1,0 +1,4 @@
+---
+profile::base::motd_message: 'FinCore STAGING'
+profile::base::admin_users:
+  - 'stageadmin'
