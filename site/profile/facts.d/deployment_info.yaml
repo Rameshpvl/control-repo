@@ -1,0 +1,4 @@
+deployment_environment: staging
+deployment_info:
+  business_unit: FinCore
+  managed_by: Puppet
