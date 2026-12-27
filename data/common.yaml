@@ -3,6 +3,10 @@ profile::database::db_name: 'fincoredb'
 profile::database::db_user: 'fincoreapp'
 profile::base::timezone: 'Asia/Kolkata'
 
+lookup_options:
+  profile::database::db_password:
+    convert_to: Sensitive
+
 profile::base::ntp_servers:
   - '0.pool.ntp.org'
   - '1.pool.ntp.org'
